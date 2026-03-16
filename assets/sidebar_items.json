@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Dashboard",
+    "image": "assets/images/dashboard.png"
+  },
+  {
+    "title": "Projects",
+    "image": "assets/images/projects.png"
+  },
+  {
+    "title": "Execution Logs",
+    "image": "assets/images/execution_logs.png"
+  },
+  {
+    "title": "Reports",
+    "image": "assets/images/reports.png"
+  },
+  {
+    "title": "Settings",
+    "image": "assets/images/settings.png"
+  },
+  {
+    "title": "About",
+    "image": "assets/images/about.png"
+  }
+]
